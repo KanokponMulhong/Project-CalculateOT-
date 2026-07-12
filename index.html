@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คำนวณค่า OT ประจำเดือน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>คำนวณค่า OT ประจำเดือน</h1>
+
+    <p>เงินเดือนต่อเดือน</p>
+    <input type="number" id="salary" min="0" placeholder="เช่น 15000">
+
+    <h3>จำนวนชั่วโมง OT</h3>
+
+    <p>OT 1 เท่า</p>
+    <input type="number" id="ot1" min="0" step="0.5" placeholder="จำนวนชั่วโมง">
+
+    <p>OT 1.5 เท่า</p>
+    <input type="number" id="ot15" min="0" step="0.5" placeholder="จำนวนชั่วโมง">
+
+    <p>OT 2 เท่า</p>
+    <input type="number" id="ot2" min="0" step="0.5" placeholder="จำนวนชั่วโมง">
+
+    <p>OT 3 เท่า</p>
+    <input type="number" id="ot3" min="0" step="0.5" placeholder="จำนวนชั่วโมง">
+
+    <div class="buttons">
+        <button onclick="calculateOT()">คำนวณ</button>
+        <button onclick="clearForm()">ล้างข้อมูล</button>
+    </div>
+
+    <div class="result">
+        <h2>ผลการคำนวณ</h2>
+
+        <p>ค่าแรงต่อชั่วโมง: <strong id="hourlyRate">0.00</strong> บาท</p>
+        <p>ค่า OT 1 เท่า: <strong id="resultOT1">0.00</strong> บาท</p>
+        <p>ค่า OT 1.5 เท่า: <strong id="resultOT15">0.00</strong> บาท</p>
+        <p>ค่า OT 2 เท่า: <strong id="resultOT2">0.00</strong> บาท</p>
+        <p>ค่า OT 3 เท่า: <strong id="resultOT3">0.00</strong> บาท</p>
+
+        <hr>
+
+        <p class="total">ค่า OT รวม: <strong id="totalOT">0.00</strong> บาท</p>
+        <p class="total">เงินเดือนรวม OT: <strong id="totalIncome">0.00</strong> บาท</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
